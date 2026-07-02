@@ -1,0 +1,14 @@
+# dados e artefatos gerados
+data/warehouse/
+data/output/
+# dados brutos reais nao vao para o repo (privacidade de clientes)
+data/raw/*.csv
+!data/raw/.gitkeep
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store

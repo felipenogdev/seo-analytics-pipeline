@@ -1,0 +1,30 @@
+# ---------------------------------------------------------------------------
+# Configuracao do pipeline de analytics de SEO.
+#
+# organic_channels: canais que somamos para compor o "Organico total".
+#   Regra do projeto: Organic Search + Organic Shopping + Organic Social.
+# clients: carteira monitorada. O id precisa bater com o prefixo do arquivo
+#   de export em data/raw/ (ex.: moda_bella_2026-05.csv).
+# ---------------------------------------------------------------------------
+
+organic_channels:
+  - Organic Search
+  - Organic Shopping
+  - Organic Social
+
+clients:
+  - id: moda_bella
+    name: Moda Bella
+    platform: Shopify
+  - id: casa_verde
+    name: Casa Verde Decor
+    platform: NuvemShop
+  - id: tech_store
+    name: Tech Store BR
+    platform: WooCommerce
+  - id: pet_amigo
+    name: Pet Amigo
+    platform: Tray
+  - id: bella_cosmeticos
+    name: Bella Cosmeticos
+    platform: Loja Integrada
